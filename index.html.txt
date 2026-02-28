@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Witchayada Portfolio</title>
+<script src="https://www.google.com/search?q=https://cdn.tailwindcss.com"></script>
+<link href="https://www.google.com/search?q=https://fonts.googleapis.com/css2%3Ffamily%3DAnuphan:wght%40300%3B400%3B700%26display%3Dswap" rel="stylesheet">
+<style>
+body { font-family: 'Anuphan', sans-serif; background-color: #f0f2f5; }
+.page-container { width: 100%; max-width: 800px; margin: 0 auto; background: white; min-height: 100vh; box-shadow: 0 0 20px rgba(0,0,0,0.1); }
+.active-tab { border-bottom: 4px solid #A64129; color: #A64129; }
+@media print { .no-print { display: none; } }
+</style>
+</head>
+<body>
+<div class="page-container flex flex-col">
+    <!-- เมนูสำหรับ iPad (แตะง่าย) -->
+    <nav class="no-print sticky top-0 bg-white border-b border-gray-200 z-50 flex justify-around p-4 shadow-sm">
+        <button onclick="showPage('cover')" class="tab-btn font-bold text-sm px-2 py-1 active-tab">หน้าปก</button>
+        <button onclick="showPage('profile')" class="tab-btn font-bold text-sm px-2 py-1 text-gray-400">ประวัติ</button>
+        <button onclick="showPage('edu')" class="tab-btn font-bold text-sm px-2 py-1 text-gray-400">การศึกษา</button>
+        <button onclick="showPage('act')" class="tab-btn font-bold text-sm px-2 py-1 text-gray-400">ผลงาน</button>
+    </nav>
+
+    <!-- ส่วนเนื้อหา -->
+    <main class="flex-1 p-6 md:p-12">
+        
+        <!-- หน้าปก -->
+        <div id="page-cover" class="content-page space-y-8 animate-fadeIn">
+            <div class="bg-[#A64129] text-white p-8 rounded-3xl text-center">
+                <h1 class="text-4xl font-bold tracking-widest uppercase">Portfolio</h1>
+                <p class="mt-2 opacity-80 uppercase tracking-widest text-xs">แฟ้มสะสมผลงาน</p>
+            </div>
+            <div class="flex flex-col items-center space-y-6">
+                <div class="w-64 h-80 bg-gray-200 rounded-[3rem] overflow-hidden border-8 border-white shadow-xl">
+                    <img src="https://r.jina.ai/i/6e191950d88046188e99e43673c2423b" class="w-full h-full object-cover" alt="โปรไฟล์">
+                </div>
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-gray-800">วิชชญาดา ธรรมสาร</h2>
+                    <p class="text-gray-400 mt-2 font-bold uppercase">โรงเรียนนารีนุกูล</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ประวัติส่วนตัว -->
+        <div id="page-profile" class="content-page hidden space-y-6">
+            <h2 class="text-3xl font-bold text-[#A64129]">Personal Profile</h2>
+            <div class="bg-gray-50 p-6 rounded-3xl space-y-4">
+                <div class="border-b pb-2"><p class="text-xs text-gray-400 uppercase">ชื่อ-นามสกุล</p><p class="font-bold">นางสาววิชชญาดา ธรรมสาร</p></div>
+                <div class="border-b pb-2"><p class="text-xs text-gray-400 uppercase">ชื่อเล่น</p><p class="font-bold">น้ำใส</p></div>
+                <div class="border-b pb-2"><p class="text-xs text-gray-400 uppercase">วันเกิด</p><p class="font-bold">16 พฤษภาคม 2553</p></div>
+                <div class="border-b pb-2"><p class="text-xs text-gray-400 uppercase">เกรดเฉลี่ย</p><p class="font-bold text-[#A64129] text-xl">3.65</p></div>
+            </div>
+            <div class="bg-black text-white p-6 rounded-3xl italic text-sm leading-relaxed">
+                "ครูคือผู้สร้างแรงบันดาลใจ ไม่ใช่แค่สอนตามตำรา แต่คือการบ่มเพาะปัญญาเพื่ออนาคตของชาติ"
+            </div>
+        </div>
+
+        <!-- การศึกษา -->
+        <div id="page-edu" class="content-page hidden space-y-8">
+            <h2 class="text-3xl font-bold text-[#A64129]">Education</h2>
+            <div class="relative border-l-4 border-[#A64129] ml-4 pl-8 space-y-12">
+                <div class="relative"><div class="absolute -left-[38px] top-1 w-4 h-4 bg-white border-4 border-[#A64129] rounded-full"></div><p class="text-[#A64129] font-bold text-sm">2565 - 2567</p><p class="font-bold text-lg">มัธยมศึกษาตอนต้น</p><p class="text-gray-400">โรงเรียนนารีนุกูล</p></div>
+                <div class="relative"><div class="absolute -left-[38px] top-1 w-4 h-4 bg-white border-4 border-[#A64129] rounded-full"></div><p class="text-[#A64129] font-bold text-sm">2568 - ปัจจุบัน</p><p class="font-bold text-lg">มัธยมศึกษาตอนปลาย</p><p class="text-gray-400">โรงเรียนนารีนุกูล</p></div>
+            </div>
+        </div>
+
+        <!-- ผลงาน -->
+        <div id="page-act" class="content-page hidden space-y-6">
+            <h2 class="text-3xl font-bold text-[#A64129]">Activities</h2>
+            <div class="grid grid-cols-1 gap-4">
+                <div class="bg-gray-50 p-4 rounded-3xl flex gap-4 items-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-2xl shrink-0"></div>
+                    <div><p class="font-bold text-sm">การแข่งขันตอบปัญหาวิชาการ</p><p class="text-xs text-gray-400">ได้รับรางวัลรองชนะเลิศอันดับ 1</p></div>
+                </div>
+                <div class="bg-gray-50 p-4 rounded-3xl flex gap-4 items-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-2xl shrink-0"></div>
+                    <div><p class="font-bold text-sm">กิจกรรมจิตอาสา</p><p class="text-xs text-gray-400">พัฒนาชุมชนโรงเรียนบ้านปลาดุก</p></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="p-8 text-center text-[10px] text-gray-300 uppercase tracking-[0.3em]">
+        Witchayada Portfolio © 2025
+    </footer>
+</div>
+
+<script>
+    function showPage(id) {
+        document.querySelectorAll('.content-page').forEach(p => p.classList.add('hidden'));
+        document.getElementById('page-' + id).classList.remove('hidden');
+        
+        document.querySelectorAll('.tab-btn').forEach(b => {
+            b.classList.remove('active-tab', 'text-[#A64129]');
+            b.classList.add('text-gray-400');
+        });
+        event.currentTarget.classList.add('active-tab', 'text-[#A64129]');
+        window.scrollTo(0,0);
+    }
+</script>
+
+</body>
+</html>
